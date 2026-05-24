@@ -49,6 +49,9 @@ public:
 	UPROPERTY(EditAnywhere, Category = "Input")
 	UInputAction* TurnAciton;
 
+	UPROPERTY(EditAnywhere, Category = "Input")
+	UInputAction* FireAciton;
+
 	UPROPERTY(VisibleAnywhere)
 	USpringArmComponent* SpringArmComp;
 

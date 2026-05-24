@@ -28,6 +28,7 @@ void ABattleBlasterGameMode::BeginPlay()
 				Tower->Tank = Tank;
 			}
 		}
+		LoopIndex++;
 	}
 
 }

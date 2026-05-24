@@ -53,6 +53,7 @@ void ATank::SetupPlayerInputComponent(UInputComponent* PlayerInputComponent)
 	if (UEnhancedInputComponent* EIC = Cast<UEnhancedInputComponent>(PlayerInputComponent)) {
 		EIC->BindAction(MoveAciton, ETriggerEvent::Triggered, this, &ATank::MoveInput);
 		EIC->BindAction(TurnAciton, ETriggerEvent::Triggered, this, &ATank::TurnInput);
+		EIC->BindAction(FireAciton, ETriggerEvent::Started, this, &ATank::Fire);
 	}
 	
 }

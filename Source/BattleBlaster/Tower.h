@@ -35,9 +35,13 @@ public:
 	UPROPERTY(EditAnywhere)
 	float FireRange = 300.0f;
 
-public:
+	UPROPERTY(EditAnywhere)
+	float FireRate = 2.0f;
+
 	ATank* Tank;
 
-
+public:
+	void CheckFireCondition();
+	bool InFireRange();
 
 };
